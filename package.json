@@ -1,6 +1,6 @@
 {
     "package_version": 2,
-    "name": "cocos-creator-mcp",
+    "name": "@iflow-mcp/harady-cocos-creator-mcp",
     "version": "1.14.0",
     "author": "harady",
     "editor": ">=3.8.0",
@@ -8,8 +8,11 @@
         "build": "tsc && node scripts/postbuild.js",
         "watch": "tsc -w"
     },
-    "description": "MCP Server for Cocos Creator [3dbebdaf4973]",
+    "description": "MCP Server for Cocos Creator [2ade3d2fa124]",
     "main": "./dist/main.js",
+    "bin": {
+        "iflow-mcp_harady-cocos-creator-mcp": "client/stdio-bridge.js"
+    },
     "dependencies": {
         "vue": "^3.1.4",
         "wasm-vips": "^0.0.17"
